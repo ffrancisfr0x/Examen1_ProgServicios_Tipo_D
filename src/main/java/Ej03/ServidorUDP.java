@@ -51,7 +51,7 @@ public class ServidorUDP {
                     mensaje = "Voto registrado. Totales -> JAVA:" + votos.get("JAVA") + " PYTHON:" + votos.get("PYTHON") + " C++:" + votos.get("C++");
                 }
 
-                byte[] bytes = mensaje.getBytes("UTF-8");
+                byte[] bytes = mensaje.getBytes();
                 DatagramPacket envio = new DatagramPacket(bytes, bytes.length, inetAddress, recibo.getPort());
                 datagramSocket.send(envio);
             }
