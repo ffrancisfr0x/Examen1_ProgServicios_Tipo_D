@@ -29,7 +29,7 @@ public class ClienteUDP {
                 byte[] buffer = new byte[1024];
                 DatagramPacket recibido = new DatagramPacket(buffer, buffer.length);
                 socket.receive(recibido);
-                String datosRecibido = new String(recibido.getData());
+                String datosRecibido = new String(recibido.getData(), 0, recibido.getLength());
 
                 System.out.println("Servidor -> " + datosRecibido);
             }
