@@ -9,7 +9,7 @@ public class ClienteUDP {
         try (DatagramSocket socket = new DatagramSocket(); Scanner teclado = new Scanner(System.in)) {
             InetAddress inetAddress = InetAddress.getByName("localhost");
             System.out.println("Cliente de votación UDP (servidor " + inetAddress + ": " + ServidorUDP.PUERTO + ")");
-            System.out.println("Opciones: JAVA | PYTHON C++     (SALIR para terminar)");
+            System.out.println("Opciones: JAVA | PYTHON | C++     (SALIR para terminar)");
 
             while (true){
                 System.out.print("Voto: ");
